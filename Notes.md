@@ -541,10 +541,15 @@ result=$?
 echo "sum of 2 and 10 is $result"
 ```
 
-
-
 </details>
 
+---
+
+<details>
+
+<summary>Video: Environment Variables</summary>
+
+</details>
 
 
 
