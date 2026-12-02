@@ -269,6 +269,35 @@ Grep Command:
 - `grep [pattern]` = Searches for a particular pattern of characters and displays all lines that contain that pattern
     - `-v` = Invert match; selected lines are those not matching any of the specified patterns.
 
+More piping examples/use cases:
+
+- `history | grep sudo` = Look for any commands of history commands, which have 'sudo' word in it.
+- `history | grep "sudo chmod"` = Look for any commands of history commands, which have 'sudo chmod' phrase in it.
+- `history | grep sudo | less` = History output will pass output to grep and filter for 'sudo' and this output will again be piped or passed to less program.
+- `ls /usr/bin/ | grep java` = Filter ls output for java.
+- `cat Documents/java-app/config.yaml | grep ports` = See all 'ports' occurences in config.yaml file.
+
+**Redirects in Linux:**
+
+- `>` = Redirect Operator = Takes the output from the previous command and sends it to a file that you give.
+
+Different redirects examples/use cases:
+
+- `history | grep sudo > sudo-commands.tx` = Redirect output into a 'sudo-commands.txt' file
+-  `cat sudo-commands.txt > sudo-rm-commands.txt` = Redirect output of 'sudo-commands.txt' file into 'sudo-rm-commands.txt' file
+-  `history | grep rm > sudo-rm-commands.txt` = Redirect output of filtered history commands into existing 'sudo-rm-commands.txt' file. Note: Contents of file will be overwritten
+-  `history | grep rm >> sudo-rm-commands.txt` = Redirect output of filtered history commands into existing 'sudo-rm-commands.txt' file. Note: Contents of file will be appended
+
+Standard Input / Output:
+
+Every program has 3 built-in streams:
+
+- STDIN (0)
+- STDOUT (1)
+- STDERR (2)
+
+`2>/dev/null` = Redirect stderr to /dev/null, i.e. suppress the error output 2>&1 = Redirect stderr to stdout
+
 
 
 
