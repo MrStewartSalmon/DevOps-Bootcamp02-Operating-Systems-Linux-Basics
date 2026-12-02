@@ -549,6 +549,20 @@ echo "sum of 2 and 10 is $result"
 
 <summary>Video: Environment Variables</summary>
 
+Variables store information. Environment variables are available for the whole environment. An environment variable consists of name=value pair.
+
+**Existing Environment Variables:**
+
+-`SHELL=/bin/bash` = default shell program, in this case bash
+-`HOME=/home/stewart` = current user's home directory
+-`USER=stewart` = currently logged in user
+-`printenv` = List all environment variables
+-`printenv | less` = List all environment variables with less program
+-`printenv [environment variable]` = Display value of given environment variable, e.g. `printenv USER`
+-`printenv | grep USER` = Filter environment variables, which have 'USER' in the name
+-`echo $USER` = Print value of USER environment variable
+
+
 </details>
 
 
