@@ -298,12 +298,17 @@ Every program has 3 built-in streams:
 
 `2>/dev/null` = Redirect stderr to /dev/null, i.e. suppress the error output 2>&1 = Redirect stderr to stdout
 
+</details>
 
+---
 
+<details>
 
+<summary>Video: Introduction to Shell Scripting - Part 1</summary>
 
 
 </details>
+
 
 
 
