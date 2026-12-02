@@ -429,6 +429,44 @@ echo "group $2"
 `bash example.sh name lastname`
 
 
+**Loops:**
+
+```bash
+#!/bin/bash
+
+echo "all params: $*"
+echo "number of params: $#"
+
+for param in "$@"
+do
+  if [ -d "$param" ]
+  then
+    echo "listing files in $param"
+    ls -l -- "$param"
+  fi
+
+  echo "$param"
+done
+
+sum=0
+
+while true
+do
+  read -r -p "Enter a score (or q to quit): " score || break
+
+  if [ "$score" = "q" ]
+  then
+    break
+  fi
+
+  sum=$((sum + score))
+  echo "total score: $sum"
+done
+```
+
+
+
+
 
 
 
