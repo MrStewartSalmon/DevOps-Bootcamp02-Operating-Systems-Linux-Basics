@@ -306,6 +306,24 @@ Every program has 3 built-in streams:
 
 <summary>Video: Introduction to Shell Scripting - Part 1</summary>
 
+Create and open setup.sh file in vim editor:
+`vim setup.sh`
+
+In setup.sh file:
+
+#!/bin/bash
+
+echo "Setup and configure server"
+
+# save file with 
+ESC :wq 
+
+# make file executable
+chmod u+x setup.sh
+
+# execute script
+./setup.sh 
+bash setup.sh
 
 </details>
 
