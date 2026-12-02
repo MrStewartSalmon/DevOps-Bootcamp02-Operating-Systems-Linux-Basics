@@ -569,6 +569,21 @@ Variables store information. Environment variables are available for the whole e
 
 -`echo $USER` = Print value of USER environment variable
 
+**Create own Environment Variables:**
+
+-`export DB_USERNAME=dbuser` = Set environment variable 'DB_USERNAME' with value 'dbuser'
+
+-`export DB_PASSWORD=secretpwdvalue` = Set environment variable 'DB_PASSWORD' with value 'secretpwdvalue'
+
+-`export DB_NAME=mydb` = Set environment variable 'DB_NAME' with value 'mydb'
+
+-`printenv | grep DB` = Filter environment variables for 'DB' characters
+
+-`export DB_NAME=newdbname` = Set environment variable 'DB_NAME' to new value 'newdbname'
+
+
+
+
 
 </details>
 
