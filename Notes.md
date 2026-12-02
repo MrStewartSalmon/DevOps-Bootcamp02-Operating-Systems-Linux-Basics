@@ -408,7 +408,17 @@ echo "thanks for your password $user_pwd"
 
 </details>
 
+**Script Parameters:**
 
+```bash
+#!/bin/bash
+
+echo "all params: $*"
+echo "number of params: $#"
+
+echo "user $1"
+echo "group $2"
+```
 
 
 
