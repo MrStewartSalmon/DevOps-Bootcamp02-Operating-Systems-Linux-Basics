@@ -330,6 +330,18 @@ bash setup.sh
 ```
 </details>
 
+---
+
+<details>
+
+<summary>Video: Shell Scripting Part 2 - Concepts & Syntax</summary>
+
+</details>
+
+
+
+
+
 
 
 
