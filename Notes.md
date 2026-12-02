@@ -9,7 +9,6 @@ General Operations:
 - `clear` — Clearns terminal.
 
 Directory Operatings:
-
 - `pwd` — shows your current directory.
 - `ls` — lists files and folders.
 - `cd` — changes directory.
@@ -24,6 +23,7 @@ File Operations:
 - `rm -d [dirname]` or `rmdir [dirname]`  — Delete an empty directory.
 
 Navigating in the File System:
+
 
 - `cd usr/local/bin` — Navigate multiple dirs (relative path - relative to current dir). Move to bin directory.
 - `cd ../..` — Move up 2 hierarchies, so go to 'usr' directory.
@@ -335,6 +335,22 @@ bash setup.sh
 <details>
 
 <summary>Video: Shell Scripting Part 2 - Concepts & Syntax</summary>
+
+**Variables:**
+
+```bash
+#!/bin/bash
+
+echo "Setup and configure server"
+
+file_name=config.yaml
+config_files=$(ls config)
+
+echo "using file $file_name to configure something"
+echo "here are all configuration files: $config_files"
+```
+
+
 
 </details>
 
