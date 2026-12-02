@@ -244,6 +244,7 @@ Set permissions for all owners with 3 digits, 1 digit for each owner [Absolute v
 
 <summary>Video: Basic Linux Commands - Pipes & Redirects (CLI - Part 3)</summary>
 
+
 **Pipe & Less:**
 
 Pipe Command:
