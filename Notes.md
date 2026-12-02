@@ -245,12 +245,29 @@ Set permissions for all owners with 3 digits, 1 digit for each owner [Absolute v
 <summary>Video: Basic Linux Commands - Pipes & Redirects (CLI - Part 3)</summary>
 
 
+
 **Pipe & Less:**
 
 Pipe Command:
 
 - `|`= Pipe command = Pipes the output of the previous command as an input to the next command
 
+Less Command:
+
+- `less [filename]` = Displays the contents of a file or a command output, one page at a time. And allows to navigate forward (by typing space) and backward (by typing b) through the file.
+
+Different piping examples/use cases:
+
+- `cat /var/log/syslog | less` = Pipes the output of 'syslog' file to less program.
+- `ls /usr/bin | less` = Pipes the output of ls command to less program.
+- `history | less` = Pipes the output of history command to less program.
+
+**Pipe & Grep:**
+
+Grep Command:
+
+- `grep [pattern]` = Searches for a particular pattern of characters and displays all lines that contain that pattern
+    - `-v` = Invert match; selected lines are those not matching any of the specified patterns.
 
 
 
