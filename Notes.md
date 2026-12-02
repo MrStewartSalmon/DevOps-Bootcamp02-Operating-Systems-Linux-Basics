@@ -471,6 +471,78 @@ done
 
 <summary>Video: Shell Scripting Part 3 - Concepts & Syntax</summary>
 
+**Functions:**
+```bash
+#!/bin/bash
+
+echo "all params: $*"
+echo "number of params: $#"
+
+for param in "$@"
+do
+  if [ -d "$param" ]
+  then
+    echo "listing files in $param"
+    ls -l -- "$param"
+  fi
+
+  echo "$param"
+done
+
+# Declare a function that keeps a running total
+score_sum() {
+  local total=0
+  local score
+
+  while read -r -p "Enter a score (or q to quit): " score
+  do
+    if [ "$score" = "q" ]
+    then
+      break
+    fi
+
+    total=$((total + score))
+    echo "total score: $total"
+  done
+}
+
+# Invoke the function
+score_sum
+
+# Declare a function that creates a file
+create_file() {
+  local file_name=$1
+  local is_shell_script=$2
+
+  touch -- "$file_name" || return 1
+  echo "file $file_name created"
+
+  if [ "$is_shell_script" = "true" ]
+  then
+    chmod u+x -- "$file_name" || return 1
+    echo "added execute permission"
+  fi
+}
+
+# Invoke the function with different arguments
+create_file test.txt
+create_file myfile.yaml
+create_file myscript.sh true
+
+# Demonstrate a function's exit status
+sum() {
+  local total=$(($1 + $2))
+  return "$total"
+}
+
+sum 2 10
+result=$?
+
+echo "sum of 2 and 10 is $result"
+```
+
+
+
 </details>
 
 
