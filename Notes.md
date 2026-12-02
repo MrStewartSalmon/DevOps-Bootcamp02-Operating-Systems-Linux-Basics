@@ -311,20 +311,23 @@ Create and open setup.sh file in vim editor:
 
 In setup.sh file:
 
+In `setup.sh` file:
+
+```bash
 #!/bin/bash
 
 echo "Setup and configure server"
 
-# save file with 
-ESC :wq 
+# save file with
+ESC :wq
 
 # make file executable
 chmod u+x setup.sh
 
 # execute script
-./setup.sh 
+./setup.sh
 bash setup.sh
-
+```
 </details>
 
 
