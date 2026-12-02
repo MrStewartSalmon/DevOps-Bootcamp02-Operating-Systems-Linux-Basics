@@ -464,8 +464,16 @@ do
 done
 ```
 
+</details>
 
 
+---
+
+<details>
+
+<summary>Video: Shell Scripting Part 3 - Concepts & Syntax</summary>
+
+</details>
 
 
 
