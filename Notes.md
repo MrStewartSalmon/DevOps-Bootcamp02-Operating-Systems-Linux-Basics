@@ -395,6 +395,16 @@ echo "here are all configuration files: $config_files"
 # use double brackets [[ ]] for conditions in bash scripts
 ```
 
+**User input:**
+
+```bash
+#!/bin/bash
+
+echo "Reading user input"
+
+read -p "Please enter your password: " user_pwd
+echo "thanks for your password $user_pwd"
+```
 
 </details>
 
