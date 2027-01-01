@@ -625,7 +625,7 @@ Useful Networking Commands:
 - `ifconfig` = for configuring and troubleshooting networks. It has since been replaced by the `ip` command
 
 - `netstat` = tool for printing network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
-
+    - By default, netstat displays a list of open sockets.
 
 
 
