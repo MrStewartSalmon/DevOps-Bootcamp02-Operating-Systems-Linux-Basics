@@ -616,6 +616,15 @@ Add environment variables to the '~/.bashrc' file or your specific shell 'rc' fi
 
 <summary>Video: Networking</summary>
 
+Useful Networking Commands:
+
+- `ip` = one of the basic commands. For setting up new systems and assigning IPs to troubleshooting existing systems. Can show address information, manipulate routing, plus display network various devices, interfaces, and tunnels.
+
+
+
+
+
+
 
 
     
