@@ -666,8 +666,6 @@ Two Files used by SSH:
 - `~/.ssh/known_hosts` = lets the client authenticate the server to check that it isn't connecting to an impersonatorn (contains the public keys of trusted servers)
 - `~/.ssh/authorized_keys` = lets the server authenticate the user (contains the public keys of authorized clients)
   
-
-    - 
  
 </details>
 
