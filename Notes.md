@@ -626,20 +626,22 @@ Useful Networking Commands:
 
 - `netstat` = tool for printing network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
     - By default, netstat displays a list of open sockets.
-    - `-t`
+    - `-t` = Show sockets of the tcp address family.
+    - `-l` = Show only listening sockets. (These are omitted by default.)
+    - `-n` = Show numerical addresses instead of trying to determine symbolic host, port or user names.
+    - `-p` = Show the PID and name of the program to which each socket belongs.
 
+- `ps aux` =
 
+    - ps = displays information about a selection of the active processes
+    - a = show processes for all users
+    - u = display the process's user/owner
+    - x = also show processes not attached to a terminal
 
+  -`nslookup` = Find DNS related query
 
+  - `ping` = To check connectivity between two nodes
     
-
-
-
-
-
-
-
-
 
 </details>
 
