@@ -626,7 +626,7 @@ Useful Networking Commands:
 
 - `netstat` = tool for printing network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
     - By default, netstat displays a list of open sockets.
-
+    - `-t`
 
 
 
