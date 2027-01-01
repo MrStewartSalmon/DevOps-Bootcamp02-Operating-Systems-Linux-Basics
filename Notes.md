@@ -611,7 +611,15 @@ Add environment variables to the '~/.bashrc' file or your specific shell 'rc' fi
 
 -`PATH=$PATH:/home/stewart` = Appending /home/nana folder to the existing $PATH value
 
+---
+<details>
 
+<summary>Video: Networking</summary>
+
+
+
+    
+</details>
 
 
 
