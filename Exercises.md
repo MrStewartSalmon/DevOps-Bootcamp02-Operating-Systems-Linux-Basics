@@ -58,6 +58,7 @@ $ sudo reboot
 
 <summary>Exercise 2: Bash Script - Install Java</summary>
 
+<br>
 Write a bash script using Vim editor that installs the latest java version and checks whether java was installed successfully by executing a
 `java -version` command.
 
