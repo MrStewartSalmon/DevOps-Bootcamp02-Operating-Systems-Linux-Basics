@@ -80,7 +80,7 @@ It prints relevant informative messages for all 3 conditions. Installation was s
 
 script:
 
-```console
+```bash
 #!/bin/bash
 
 function installation_needed {
