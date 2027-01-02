@@ -1,4 +1,4 @@
-# Exercise 
+# Exercises
 
 <details>
 
@@ -50,7 +50,7 @@ $ sudo apt install ubuntu-desktop
 
 $ sudo reboot
 ```
-
+</details>
 ---
 
 <details>
