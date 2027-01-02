@@ -76,6 +76,63 @@ It prints relevant informative messages for all 3 conditions. Installation was s
 
 </details>
 
+---
+
+script:
+
+```console
+#!/bin/bash
+
+function installation_needed {
+  java_version=$(java -version 2>&1 >/dev/null | grep "java version\|openjdk version" | awk '{print $3}')
+  java_version_short=$(java -version 2>&1 >/dev/null | grep "java version\|openjdk version" | awk '{print substr($3,2,2)}')
+
+  if [[ "$java_version" = "" ]]
+  then
+    echo "No java installation found."
+    return 1
+  elif [[ "$java_version_short" = "1." ]]
+  then
+    echo "Old java version $java_version found."
+    return 1
+  elif [[ "$java_version_short" -ge 11 ]]
+  then
+    echo "Java version $java_version found."
+    return 0
+  fi
+}
+
+function install_java {
+  echo "Installing current JDK..."
+  apt-get update
+  apt-get install -y default-jre
+}
+
+function check_installation {
+  installation_needed
+  if [[ $? -eq 0 ]]
+  then
+    echo "The new java version >= 11 was successfully installed."
+  else
+    echo "The new Java version >= 11 could NOT be installed!"
+  fi
+}
+
+function main {
+  installation_needed
+  if [[ $? -eq 1 ]]
+  then
+    install_java
+    check_installation
+  else
+    echo "Java with version greater or equal 11 is already installed."
+  fi
+}
+
+main
+
+```
+
 
 
 
