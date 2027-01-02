@@ -29,6 +29,26 @@ Download Ubuntu 22.04.1 LTS Server for ARM from
 
 Installation Guide (from https://docs.getutm.app/guides/ubuntu/):
 
+- Open UTM and click the “+” button to open the VM creation wizard.
+- Select “Virtualize”.
+- Select “Linux”.
+- Click “Browse” and select the Ubuntu Server ISO downloaded from the link above. Press “Next” to continue.
+- Pick the amount of RAM and CPU cores you wish to give access to the VM. Press “Next” to continue.
+- Specify the maximum amount of drive space to allocate. Press “Next” to continue.
+- If you have a directory you want to mount in the VM, you can select it here. Alternatively, you can skip this and select the directory later from the VM window’s toolbar. The shared directory will be available after installing SPICE tools (see below). Press “Next” to continue.
+- Press “Save” to create the VM and press the Run button to start the VM.
+- Go through the Ubuntu installer. If the reboot fails, you can manually quit the VM, unmount the installer ISO, and start the VM again to boot into your new installation.
+
+<br>
+
+If you installed Ubuntu Server, then at the end of the installation, you will not have any GUI. To install Ubuntu Desktop, log in and run:
+
+`$ sudo apt update
+$ sudo apt install ubuntu-desktop
+$ sudo reboot`
+
+
+
 
 
   
