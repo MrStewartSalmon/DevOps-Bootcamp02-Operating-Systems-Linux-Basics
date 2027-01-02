@@ -44,9 +44,9 @@ Installation Guide (from https://docs.getutm.app/guides/ubuntu/):
 If you installed Ubuntu Server, then at the end of the installation, you will not have any GUI. To install Ubuntu Desktop, log in and run:
 
 ```console
-$ sudo apt update <br>
+$ sudo apt update 
 
-$ sudo apt install ubuntu-desktop <br>
+$ sudo apt install ubuntu-desktop 
 
 $ sudo reboot
 ```
