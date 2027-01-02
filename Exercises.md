@@ -53,6 +53,7 @@ $ sudo reboot
 </details>
 
 
+---
 <details>
 
 <summary>Exercise 2: Bash Script - Install Java</summary>
